@@ -1,6 +1,6 @@
 Como usuario quiero ver una lista de películas y la información referida a la misma para conocer los datos.
 
-Como administrador quiero la peliculas se muestre en paginas para solo tener cargada 3 (anterio, actual y siguiente).
+Como administrador quiero la peliculas se muestre en paginas para solo tener cargada 3 (anterior, actual y siguiente).
 
 Como usuario quiero ver el trailer y una foto de la película  para saber como se ve.
 
