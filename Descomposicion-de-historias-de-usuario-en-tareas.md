@@ -10,7 +10,7 @@ Como administrador quiero la peliculas se muestre en paginas para solo tener car
 
 Como usuario quiero ver el trailer y una foto de la película  para saber como se ve.
 
-* Descargar foto
+* Ver foto
 * Acceder al tráiler
 
 
